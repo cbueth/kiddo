@@ -264,6 +264,11 @@
 #[doc(hidden)]
 mod custom_serde;
 
+// Experimental, self-contained prototype of compressed (N32) splitters for
+// immutable trees. Unstable demo only; not wired into `KdTree`.
+#[cfg(feature = "compressed_splitters")]
+#[doc(hidden)]
+pub mod compressed_splitters;
 pub mod kd_tree;
 #[doc(hidden)]
 pub type KdTree<

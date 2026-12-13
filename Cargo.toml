@@ -37,6 +37,7 @@ features = [
 
 [features]
 cargo_asm = []
+compressed_splitters = []
 csv = ["dep:csv"]
 default = ["fixed", "multi-threaded"]
 buffered_result_collection = ["dep:smallvec"]
