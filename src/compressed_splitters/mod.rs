@@ -97,3 +97,6 @@ impl fmt::Display for CompressedSplitterError {
 }
 
 impl std::error::Error for CompressedSplitterError {}
+
+#[cfg(test)]
+mod tests;
