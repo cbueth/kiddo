@@ -63,7 +63,7 @@ use std::fmt;
 mod key;
 mod store;
 
-pub use key::MAX_REAL_KEY;
+pub use key::{OrderedKeyCoord, MAX_REAL_KEY};
 pub use store::CompressedSplitters;
 
 /// Errors produced by construction or routing.

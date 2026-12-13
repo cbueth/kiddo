@@ -441,6 +441,11 @@ name = "build_v6_query_focus_archives"
 path = "examples/build_v6_query_focus_archives.rs"
 required-features = ["rkyv_08", "test_utils"]
 
+[[example]]
+name = "compressed_splitters_demo"
+path = "examples/compressed_splitters_demo.rs"
+required-features = ["compressed_splitters"]
+
 #[[example]]
 #name = "avx2-check"
 #path = "examples/avx2-check.rs"
